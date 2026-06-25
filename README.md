@@ -367,5 +367,3 @@ Developed a polished React dashboard with resume upload, job description input, 
 
 **Sujith T**
 
-GitHub: https://github.com/YOUR_USERNAME
-LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/
